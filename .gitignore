@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+.vite/
+
+# Runtime Data & Models
+backend/data/uploads/
+backend/data/outputs/
+backend/data/watchlist/
+backend/models/*.onnx
+backend/models/*.pt
+*.mp4
+*.avi
+*.mov
+
+# Environment & OS
+.env
+.DS_Store
+Thumbs.db
